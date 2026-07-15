@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Erick Tamo Noelitiana — Portfolio Professionnel</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Liaison avec le fichier CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient Glow BG -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="logo">JEAN ERICK TAMO N.</div>
+        <div class="contact-top">
+            <a href="mailto:jnoelitiana@gmail.com"><i class="fa-regular fa-envelope"></i> E-mail</a>
+            <a href="https://wa.me/261382287112" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        </div>
+    </header>
+
+    <div class="portfolio-wrapper">
+        <div class="presentation-container">
+            <!-- Navigation Tabs/Slides -->
+            <div class="presentation-tabs">
+                <button class="tab-btn active" onclick="goToSlide(1)">01. Présentation</button>
+                <button class="tab-btn" onclick="goToSlide(2)">02. Compétences</button>
+                <button class="tab-btn" onclick="goToSlide(3)">03. Environnement</button>
+                <button class="tab-btn" onclick="goToSlide(4)">04. Études de Cas</button>
+                <button class="tab-btn" onclick="goToSlide(5)">05. Expérience</button>
+                <button class="tab-btn" onclick="goToSlide(6)">06. Contact</button>
+            </div>
+
+            <!-- Slides Viewport -->
+            <div class="slides-viewport">
+                
+                <!-- Slide 1: Welcome/Overview with Profil Photo -->
+                <div class="slide active" id="slide-1">
+                    <div class="hero-slide">
+                        <div class="hero-left">
+                            <span class="hero-badge">Data Specialist & Web Designer</span>
+                            <h1 class="hero-title">Optimiser, Structurer & <span>Valoriser vos Données</span></h1>
+                            <p class="hero-desc">Professionnel polyvalent avec plus de 10 ans d'expérience dans l'écosystème numérique. J'allie une solide expertise en traitement de données et CRM à des compétences techniques en développement web pour propulser l'efficacité de vos projets.</p>
+                            <div style="display: flex; gap: 15px; justify-content: flex-start;">
+                                <button class="control-btn" style="background: var(--accent-indigo); border-color: var(--accent-indigo);" onclick="goToSlide(2)">
+                                    Explorer mon profil <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="hero-right">
+                            <div class="avatar-container">
+                                <!-- User's Profile Photo -->
+                                <img src="PROFIL.png" alt="Photo de Profil Jean Erick">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Skills Matrix -->
+                <div class="slide" id="slide-2">
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-spider"></i></div>
+                            <h3 class="skill-title">Data Scraping & Entry</h3>
+                            <p class="skill-desc">Extraction automatisée de données web, structuration d'informations complexes, et saisie rigoureuse de bases de données.</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                            <h3 class="skill-title">Analyse de Données</h3>
+                            <p class="skill-desc">Nettoyage complet (Data Quality), croisement et extraction d'indicateurs clés de performance (KPIs).</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                            <h3 class="skill-title">Web Design (HTML/CSS)</h3>
+                            <p class="skill-desc">Intégration d'interfaces ergonomiques, responsives et modernes. Maîtrise avancée de CMS comme WordPress.</p>
+                        </div>
+                        <div class="skill-card">
+                            <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+                            <h3 class="skill-title">Gestion CRM (HubSpot)</h3>
+                            <p class="skill-desc">Création de flux automatisés, gestion des tunnels de vente et optimisation continue des bases de données de contact.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Environnement de travail avec Photos -->
+                <div class="slide" id="slide-3">
+                    <div class="workspace-slide">
+                        <div class="workspace-text">
+                            <h3>Mon environnement de travail</h3>
+                            <p>Étant spécialisé dans le télétravail à 100%, je dispose d'une infrastructure moderne et d'un bureau ergonomique pour garantir une productivité maximale.</p>
+                            <p>Mes outils d'analyse de données et mes environnements de développement me permettent de gérer vos projets complexes avec rigueur et sécurité, tout en assurant une qualité irréprochable.</p>
+                        </div>
+                        <div class="workspace-img-grid">
+                            <img src="Ergonomic Home Office Inspiration.jfif" alt="Bureau ergonomique" class="w-img">
+                            <img src="1.jfif" alt="Dashboard CRM" class="w-img">
+                            <img src="3.jfif" alt="Responsive Web Design" class="w-img">
+                            <img src="4.jfif" alt="Analyse de données sur ordinateur" class="w-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Case Studies / Projects avec Photos -->
+                <div class="slide" id="slide-4">
+                    <div class="projects-container">
+                        <div class="project-card">
+                            <img src="http://googleusercontent.com/image_collection/image_retrieval/11114584932624213035_0" alt="Data scraping" class="project-img">
+                            <span class="project-tag">Automatisation & Scraping</span>
+                            <h3 class="project-title">Fichier Prospect B2B Global</h3>
+                            <p class="project-desc">Extraction automatisée et structuration de plus de 5 000 lignes de contacts qualifiés à partir de sources web.</p>
+                            <ul class="project-list">
+                                <li><i class="fa-solid fa-check"></i> 100% Data Quality</li>
+                            </ul>
+                        </div>
+                        <div class="project-card">
+                            <img src="2.jfif" alt="CRM Dashboard" class="project-img">
+                            <span class="project-tag">CRM Optimization</span>
+                            <h3 class="project-title">Migration et Nettoyage</h3>
+                            <p class="project-desc">Réorganisation globale des pipelines commerciaux et suppression des anomalies de données sur HubSpot.</p>
+                            <ul class="project-list">
+                                <li><i class="fa-solid fa-check"></i> Standardisation des fiches</li>
+                            </ul>
+                        </div>
+                        <div class="project-card">
+                            <img src="Responsive Online Shop Designs für unterschiedliche Geräte entwickeln.jfif" alt="Web Design" class="project-img">
+                            <span class="project-tag">Développement Web</span>
+                            <h3 class="project-title">Interface Responsive</h3>
+                            <p class="project-desc">Conception de maquettes et codage en HTML5/CSS3 pour garantir vitesse et clarté sur mobile et desktop.</p>
+                            <ul class="project-list">
+                                <li><i class="fa-solid fa-check"></i> Vitesse optimisée</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 5: Experience & Timeline -->
+                <div class="slide" id="slide-5">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2025 - 2026</div>
+                            <h3 class="timeline-title">Data Specialist & Web Designer</h3>
+                            <h4 class="timeline-subtitle">Indépendant / Télétravail (100%)</h4>
+                            <p class="timeline-desc">Extraction automatisée de données web, structuration, analyse et nettoyage. Conception, intégration (HTML/CSS) et déploiement d'interfaces web.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2016 - 2025</div>
+                            <h3 class="timeline-title">Spécialiste Traitement de Données</h3>
+                            <h4 class="timeline-subtitle">ADVALOREM</h4>
+                            <p class="timeline-desc">Optimisation des processus internes pour garantir la qualité des données (Data Quality). Création d'outils d'automatisation.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2011 - 2015</div>
+                            <h3 class="timeline-title">Responsable Cybercafé</h3>
+                            <h4 class="timeline-subtitle">CYBER SPEED</h4>
+                            <p class="timeline-desc">Gestion des opérations. Supervision d'une équipe de 7 agents (réduction de 20% du temps de réponse) et augmentation du CA de 60%.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Contact & Collab -->
+                <div class="slide" id="slide-6">
+                    <div class="contact-slide">
+                        <div class="contact-info-block">
+                            <h3>Travaillons ensemble !</h3>
+                            <p style="color: var(--text-muted); line-height: 1.5; margin-bottom: 25px;">Prêt à collaborer sur vos défis de données ou de web design. N'hésitez pas à me contacter via l'un de ces canaux :</p>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+                                    <div>
+                                        <div class="contact-label">Adresse e-mail</div>
+                                        <a href="mailto:jnoelitiana@gmail.com" class="contact-val">jnoelitiana@gmail.com</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+                                    <div>
+                                        <div class="contact-label">Téléphone &amp; WhatsApp</div>
+                                        <a href="https://wa.me/261382287112" class="contact-val">+261 38 22 87 112</a>
+                                    </div>
+                                </div>
+                                <div class="contact-item">
+                                    <div class="contact-icon-box"><i class="fa-solid fa-map-location-dot"></i></div>
+                                    <div>
+                                        <div class="contact-label">Localisation</div>
+                                        <div class="contact-val">Antananarivo, Madagascar</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="collab-rules">
+                            <h4>Modalités de collaboration</h4>
+                            <ul class="collab-list">
+                                <li><i class="fa-solid fa-circle-check"></i> <div><strong>Télétravail à 100% :</strong> Totalement équipé pour une autonomie complète à distance.</div></li>
+                                <li><i class="fa-solid fa-circle-check"></i> <div><strong>Flexibilité :</strong> Disponible à temps partiel ou temps plein, adaptable à vos fuseaux horaires.</div></li>
+                                <li><i class="fa-solid fa-circle-check"></i> <div><strong>Garantie Data Quality :</strong> Aucun projet livré sans un contrôle qualité rigoureux.</div></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Slides Controls -->
+            <div class="presentation-controls">
+                <button class="control-btn" id="prev-btn" onclick="moveSlide(-1)">
+                    <i class="fa-solid fa-chevron-left"></i> Précédent
+                </button>
+                <div class="slide-dots">
+                    <span class="dot active" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                    <span class="dot" onclick="goToSlide(3)"></span>
+                    <span class="dot" onclick="goToSlide(4)"></span>
+                    <span class="dot" onclick="goToSlide(5)"></span>
+                    <span class="dot" onclick="goToSlide(6)"></span>
+                </div>
+                <button class="control-btn" id="next-btn" onclick="moveSlide(1)">
+                    Suivant <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Jean Erick Tamo Noelitiana. Tous droits réservés. Conçu avec passion en HTML/CSS.
+    </footer>
+
+    <!-- Interactive script -->
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 6;
+
+        function showSlide(slideIndex) {
+            if (slideIndex > totalSlides) { currentSlide = 1; }
+            if (slideIndex < 1) { currentSlide = totalSlides; }
+            
+            const slides = document.querySelectorAll('.slide');
+            slides.forEach(slide => slide.classList.remove('active'));
+            
+            document.getElementById('slide-' + currentSlide).classList.add('active');
+            
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach((tab, index) => {
+                if (index + 1 === currentSlide) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            const dots = document.querySelectorAll('.dot');
+            dots.forEach((dot, index) => {
+                if (index + 1 === currentSlide) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+
+        function moveSlide(n) {
+            currentSlide += n;
+            showSlide(currentSlide);
+        }
+
+        function goToSlide(n) {
+            currentSlide = n;
+            showSlide(currentSlide);
+        }
+    </script>
+</body>
+</html>
